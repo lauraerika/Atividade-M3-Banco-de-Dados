@@ -18,6 +18,8 @@ Com tudo isto pronto, foi hora de fazer a consulta de dados que foi estudada em 
   3. DDL
   4. DCL
   5. DTL
+
+
 Foi utilizado também manipulaçoes de data e hora, juntamente com manipulaçoes de strings.
 
 Conforme foi solicitado na atividade, foi modificado campos (utilizando o comando 'ALTER') e criados uma nova tabela (Medico_endereco com os campos id, cep, numero e complemento).
